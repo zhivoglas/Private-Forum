@@ -1,26 +1,75 @@
-Политика конфиденциальности приложения Zhivoglas Private Forum
-Дата вступления в силу: 25 декабря 2026 г.
-Zhivoglas («мы», «наш» или «нас») уважает вашу конфиденциальность. Настоящая Политика конфиденциальности объясняет, как обрабатывается информация при использовании бесплатного приложения Zhivoglas Private Forum («Приложение»), распространяемого через Microsoft Store.
-1. Принцип приватности и работа без регистрации
-Zhivoglas создан с упором на защиту частной жизни. Вы можете пользоваться Приложением, участвовать в обсуждениях и использовать встроенные инструменты без обязательной регистрации и предоставления персональных данных (имени, номера телефона или адреса).
-2. P2P-соединение и шифрование
-• Децентрализованная архитектура: Общение и обмен сообщениями на форуме работают на базе технологий Peer-to-Peer (P2P) и сквозного шифрования.
-• Отсутствие центрального хранения переписки: Мы не храним ваши личные сообщения и историю общения на центральных серверах. Данные передаются напрямую между устройствами участников.
-• Технические данные соединения: Для установки P2P-соединения временные технические данные (например, IP-адреса или сигнальные токены) обрабатываются исключительно в реальном времени и не сохраняются нами в виде логов.
-3. Встроенные инструменты (SEO-анализатор и медиаплеер)
-• SEO-инструменты: При проверке URL-адресов через встроенный анализатор запрос выполняется для получения открытых метаданных и структуры страницы. Мы не сохраняем историю ваших проверок и не формируем профили пользователей.
-• Медиаплеер: Аудиоплеер воспроизводит локальные файлы или транслирует контент со сторонних платформ (например, YouTube, SoundCloud, Spotify) напрямую на вашем устройстве. При воспроизведении контента со сторонних площадок эти сервисы могут обрабатывать технические данные согласно их собственным политикам конфиденциальности.
-4. Локальное хранилище и настройки
-Приложение может сохранять настройки интерфейса, пользовательские предпочтения и локальные ключи шифрования непосредственно на вашем устройстве (в локальном хранилище приложения) для корректной работы. Вы можете удалить эти данные в любой момент в настройках устройства или приложения.
-5. Телеметрия Microsoft Store
-Поскольку Приложение распространяется через магазин Microsoft Store, корпорация Microsoft может собирать обезличенные диагностические данные, отчеты об ошибках и статистику установок в соответствии с Заявлением о конфиденциальности Microsoft. Нам доступна только обобщенная анонимная аналитика в панели Microsoft Partner Center.
-6. Сторонние ссылки и сервисы
-Приложение может содержать ссылки на внешние ресурсы или использовать встроенные плееры сторонних сервисов. Мы не несем ответственности за политику конфиденциальности и содержание сторонних сайтов.
-7. Конфиденциальность детей
-Приложение не предназначено для лиц младше 13 лет (или иного возраста цифрового согласия, установленного законодательством вашей страны). Мы сознательно не собираем персональные данные детей.
-8. Изменения в Политике конфиденциальности
-Мы можем периодически обновлять настоящую Политику конфиденциальности. Актуальная версия всегда публикуется на этой странице с указанием даты обновления.
-9. Контактная информация
-Если у вас возникли вопросы по поводу данной Политики конфиденциальности или работы Приложения, свяжитесь с нами:
-• Сайт: https://zhivoglas.com/
-• Электронная почта: zhivoglas@gmail.com
+# Zhivoglas Private Forum App — Privacy Policy
+
+![Effective Date](https://img.shields.io/badge/Effective_Date-December_25,_2026-blue?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Microsoft_Store-0078D4?style=flat-square&logo=windows)
+![Privacy](https://img.shields.io/badge/Privacy-First_%7C_P2P_Encrypted-success?style=flat-square)
+
+**Zhivoglas** ("we," "our," or "us") respects your privacy. This Privacy Policy explains how information is handled when using the free **Zhivoglas Private Forum** application (the "App"), distributed via the Microsoft Store.
+
+---
+
+## 📑 Table of Contents
+
+1. [Privacy-First Approach & No Registration](#1-privacy-first-approach-and-no-registration-required)
+2. [P2P Connectivity and Encryption](#2-p2p-connectivity-and-encryption)
+3. [Built-in Tools (SEO Analyzer & Media Player)](#3-built-in-tools-seo-analyzer-and-media-player)
+4. [Local Storage and Settings](#4-local-storage-and-settings)
+5. [Microsoft Store Telemetry](#5-microsoft-store-telemetry)
+6. [Third-Party Links and Services](#6-third-party-links-and-services)
+7. [Children’s Privacy](#7-childrens-privacy)
+8. [Changes to the Privacy Policy](#8-changes-to-the-privacy-policy)
+9. [Contact Information](#9-contact-information)
+
+---
+
+## 1. Privacy-First Approach and No Registration Required
+
+Zhivoglas is designed with a focus on protecting your privacy. You can use the App, participate in discussions, and utilize built-in tools **without the need for registration** or providing personal data (such as your name, phone number, or address).
+
+## 2. P2P Connectivity and Encryption
+
+- **Decentralized Architecture:** Communication and messaging within the forum are powered by Peer-to-Peer (P2P) technology and end-to-end encryption.
+- **No Centralized Storage of Communications:** We do not store your private messages or conversation history on central servers. Data is transmitted directly between participants' devices.
+- **Technical Connection Data:** To establish a P2P connection, temporary technical data (such as IP addresses or signaling tokens) is processed solely in real-time and is not retained by us in the form of logs.
+
+## 3. Built-in Tools (SEO Analyzer and Media Player)
+
+- **SEO Tools:** When you check a URL using the built-in analyzer, a request is made to retrieve publicly available metadata and page structure. We do not store your check history, nor do we create user profiles.
+- **Media Player:** The audio player plays local files and streams content via links directly on your device. When playing content from third-party platforms, those services may process technical data in accordance with their own privacy policies.
+
+## 4. Local Storage and Settings
+
+The Application may store interface settings, user preferences, and local encryption keys directly on your device (within the application's local storage) to ensure proper functionality.
+
+> **Note:** You may delete this data at any time via your device or application settings.
+
+## 5. Microsoft Store Telemetry
+
+As the Application is distributed via the Microsoft Store, Microsoft may collect anonymized diagnostic data, error reports, and installation statistics in accordance with the [Microsoft Privacy Statement](https://privacy.microsoft.com/). We only have access to aggregated, anonymous analytics via the Microsoft Partner Center dashboard.
+
+## 6. Third-Party Links and Services
+
+The Application may contain links to external resources or utilize embedded players from third-party services. We are not responsible for the privacy policies or content of third-party websites.
+
+## 7. Children’s Privacy
+
+The Application is not intended for individuals under the age of 13 (or the age of digital consent as defined by the laws of your country). We do not knowingly collect personal data from children.
+
+## 8. Changes to the Privacy Policy
+
+We may update this Privacy Policy from time to time. The current version will always be posted on this page, along with the date of the latest update.
+
+## 9. Contact Information
+
+If you have any questions regarding this Privacy Policy or the operation of the Application, please contact us:
+
+| Channel | Details |
+| :--- | :--- |
+| 🌐 **Website** | [https://zhivoglas.com/](https://zhivoglas.com/) |
+| 📧 **Email** | [zhivoglas@gmail.com](mailto:zhivoglas@gmail.com) |
+
+---
+
+<p align="center">
+  <sub>© 2026 Zhivoglas. All rights reserved.</sub>
+</p>
